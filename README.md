@@ -6,6 +6,10 @@ A Kotlin/JVM library for coordinating two actors and one shared prop. A receiver
 
 The engine has no Android dependencies, private artwork, coroutine runtime or background clock. See the [Android Canvas demo](https://github.com/beratmumcu/android-screen-pet-behaviors) for a working adapter.
 
+![Console trace of one ball passing between two actors. Each catch follows the arrival event.](docs/round-trip.gif)
+
+The animation replays the console output below. Playback pauses briefly to make each event readable.
+
 ## Run a round trip
 
 Use JDK 17 or 21 and the included Gradle wrapper. On Windows use `gradlew.bat`.
